@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>成员A的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        header {
+            background-color: #3498db;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+        }
+        .info-item {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .back-link:hover {
+            background-color: #2980b9;
+        }
+        ul {
+            list-style-type: circle;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>边浩磊 - 个人主页</h1>
+    </header>
+
+    <div class="container">
+        <!-- 基本信息 -->
+        <div class="card">
+            <h2>📌 基本信息</h2>
+            <div class="info-item">姓名：边浩磊</div>
+            <div class="info-item">学号：2120252102</div>
+            <div class="info-item">专业：国贸专业</div>
+            <div class="info-item">团队角色：前端开发</div>
+        </div>
+
+        <!-- 学习经历 -->
+        <div class="card">
+            <h2>📚 学习经历</h2>
+            <ul>
+                <li>系统学习了HTML基础语法，掌握了网页结构搭建方法</li>
+                <li>学习了简单CSS样式设置，能完成基础网页美化</li>
+                <li>参与了团队网页的整体设计与分工协调</li>
+            </ul>
+        </div>
+
+        <!-- 兴趣爱好 -->
+        <div class="card">
+            <h2>🎯 兴趣爱好</h2>
+            <p>平时喜欢编程、阅读、听音乐，也会参与一些团队协作项目，在实践中学习新知识。</p >
+        </div>
+
+        <!-- 返回团队主页 -->
+        <a href=" index.html " class="back-link">← 返回团队主页</a >
+    </div>
+</body>
+</html>
